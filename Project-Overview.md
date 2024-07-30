@@ -32,7 +32,7 @@ Buildroot Repository will be hosted at: [TBD]
 
 Camera Driver Repository will be hosted at: [TBD] 
 
-### Team project member:
+### Team project members:
 Oluwaseun Ladipo
 
 ### Schedule Page
