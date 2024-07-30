@@ -4,12 +4,14 @@ In this project I will be designing a raspberry pi in conjunction with a USB cam
 * Security cameras for home delivery
 * Baby monitors
 * Garden Monitors 
+A simple diagram of the system is shown below. 
+![](https://github.com/cu-ecen-aeld/final-project-oladipo001/blob/main/Project_Diagram.png)
 
 ## Target Build System
 The target build system for this project will be Buildroot.
 
 ## Hardware Platform
-I intend to utilizes a Raspberry PI 4B+ for this project.  This is a very versatile platform and has been very useful to me and countless other engineers so the suport for this platform is widely adopted. Further specification about this device can be found here https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/. 
+I intend to utilizes a Raspberry PI 4B+ for this project.  This is a very versatile platform and has been very useful to me and countless other engineers so the support for this platform is widely adopted. Further specification about this device can be found here https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/. 
 
 I also plan to use a Logitech C270 webcam. The data for this webcam can be found here https://docs.rs-online.com/fb8a/0900766b8154c932.pdf.
 
