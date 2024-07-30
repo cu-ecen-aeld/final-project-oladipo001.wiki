@@ -1,40 +1,37 @@
 ## Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+In this project I will be designing a raspberry pi in conjunction with a USB camera to make a simple CCTV system. This is motivated by influx of IOT systems in the home and how many people can currently utilize these systems to perform a multitude of at home tasks. These use cases include but are not limited to the following. 
+* Pet monitoring when away from home
+* Security cameras for home delivery
+* Baby monitors
+* Garden Monitors 
 
 ## Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+The target build system for this project will be Buildroot.
 
 ## Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+I intend to utilizes a Raspberry PI 4B+ for this project.  This is a very versatile platform and has been very useful to me and countless other engineers so the suport for this platform is widely adopted. Further specification about this device can be found here https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/. 
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+I also plan to use a Logitech C270 webcam. The data for this webcam can be found here https://docs.rs-online.com/fb8a/0900766b8154c932.pdf.
 
 ## Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+As of now I do not intend to use any opensource projects on this submission. 
 
 ## Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+I intend to use part of the Buildroot documentation that was in earlier parts of this course. Any other code I will be generating for this project from scratch. 
 
 ## New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+I plan to examine how to connect a screen and a camera to the raspberry pi system to run in an efficient manner. In these situations it will be important to have a constant stream of data that would not fail until the system is called to cancel the camera itself. If necessary it would also be useful to display some time and date data as these camera are primarily for important data transfer to the user. 
 
 ## Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+I will be using some of the information I learned in the ECEA 5318 class. The final project in this class involved developing a camera driver on a real time system. I will be developing a typical camera driver rather than a real time system as there are no time constraints that will be on this system.
 
 ## Source Code Organization
-TBD: Modify the content below:
+Buildroot Repository will be hosted at: [TBD]
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Camera Driver Repository will be hosted at: [TBD] 
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-## Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-### Team project members:
-TBD: list members. List high level role in the project for each member
+### Team project member:
+Oluwaseun Ladipo
 
 ### Schedule Page
 (https://github.com/users/oladipo001/projects/3)
