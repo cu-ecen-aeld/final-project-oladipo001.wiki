@@ -28,9 +28,9 @@ I plan to examine how to connect a screen and a camera to the raspberry pi syste
 I will be using some of the information I learned in the ECEA 5318 class. The final project in this class involved developing a camera driver on a real time system. I will be developing a typical camera driver rather than a real time system as there are no time constraints that will be on this system.
 
 ## Source Code Organization
-Buildroot Repository will be hosted at: [TBD]
+Buildroot Repository will be hosted at: (https://github.com/cu-ecen-aeld/final-project-oladipo001)
 
-Camera Driver Repository will be hosted at: [TBD] 
+Camera Driver Repository will be hosted at: (https://github.com/oladipo001/Camera-Driver) 
 
 ### Team project members:
 Oluwaseun Ladipo
