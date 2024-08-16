@@ -2,7 +2,7 @@
 This page provide's an overview of Seun Ladipo's contribution to the Security Camera final project.
 
 # Video Outline
-Final Video Link:  <TODO: insert link to video>
+Final Video Link: (https://drive.google.com/file/d/1HuRXl6EgVDsgAu8UfssVm8crB7tCG9o8/view?usp=sharing)
 
 The video demonstrates:
 
